@@ -1,0 +1,6 @@
+{
+  "name": "Suncrest Drift",
+  "description": "High-speed 3D coastal hover-runner built for YouTube Playables with procedural PBR visuals, synthesized audio, cloud save, and rewarded revives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
